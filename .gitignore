@@ -1,0 +1,39 @@
+# Ignorar todo por defecto
+*
+
+# Permitir directorios
+!*/
+
+# Desarrollo web
+!*.html
+!*.htm
+!*.css
+!*.js
+!*.json
+
+# Imagenes
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.webp
+!*.ico
+
+# Fuentes
+!*.woff
+!*.woff2
+
+# Documentacion
+!*.txt
+!*.md
+
+# Configuracion
+!.gitignore
+!/.github/CODEOWNERS
+
+# Directorios y archivos excluidos
+node_modules/
+.vscode/
+.idea/
+.env
+.env.*
