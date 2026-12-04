@@ -13,68 +13,18 @@
     <span class="badge">SECCIÓN 07 · DAW</span>
   </nav>
 
-  <header class="hero">
-    <p class="eyebrow">Vice City · Estado de Leonida</p>
+  <main class="contenedor">
     <h1>Grand Theft Auto VI</h1>
-    <p>Lucia y Jason protagonizan la nueva entrega de Rockstar Games en el estado de Leonida.</p>
-  </header>
+    <p class="subtitulo">Lucia y Jason en el estado de Leonida.</p>
 
-  <main class="showcase">
-    <figure class="featured-card" id="ver-imagen">
-      <img src="500_333.jpeg" alt="Lucia y Jason, protagonistas de GTA VI en el estado de Leonida">
-      <figcaption>
-        <strong>Lucia y Jason · Estado de Leonida</strong>
-        <span>Haz clic en la imagen para verla a pantalla completa</span>
-      </figcaption>
+    <figure class="marco-imagen">
+      <img src="500_333.jpeg" alt="Lucia y Jason, protagonistas de GTA VI">
     </figure>
-
-    <section class="info-box">
-      <h2>Datos de la entrega</h2>
-      <ul>
-        <li><strong>Protagonistas:</strong> Lucia y Jason</li>
-        <li><strong>Ambientación:</strong> Vice City y Estado de Leonida</li>
-        <li><strong>Desarrolladora:</strong> Rockstar Games</li>
-        <li><strong>Género:</strong> Acción y mundo abierto</li>
-      </ul>
-    </section>
   </main>
-
-  <div id="visor" class="visor" aria-hidden="true">
-    <button id="cerrar-visor" class="cerrar-visor" type="button" aria-label="Cerrar">✕</button>
-    <img id="visor-img" src="" alt="">
-  </div>
 
   <footer>
     <p>Práctica de Git y GitHub · 1º DAW · Sección 07</p>
   </footer>
-
-  <script>
-    const visor = document.getElementById('visor');
-    const visorImg = document.getElementById('visor-img');
-    const tarjeta = document.querySelector('.featured-card');
-    const cerrar = document.getElementById('cerrar-visor');
-
-    tarjeta.addEventListener('click', () => {
-      const img = tarjeta.querySelector('img');
-      visorImg.src = img.src;
-      visorImg.alt = img.alt;
-      visor.classList.add('abierto');
-      visor.setAttribute('aria-hidden', 'false');
-    });
-
-    function cerrarVisor() {
-      visor.classList.remove('abierto');
-      visor.setAttribute('aria-hidden', 'true');
-    }
-
-    cerrar.addEventListener('click', cerrarVisor);
-    visor.addEventListener('click', (e) => {
-      if (e.target === visor) cerrarVisor();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') cerrarVisor();
-    });
-  </script>
 
 </body>
 </html>
