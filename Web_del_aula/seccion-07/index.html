@@ -26,9 +26,19 @@
   <main>
     <section id="galeria" class="bloque">
       <h2 class="section-title">Galería de Leonida y Vice City</h2>
-      <p class="section-desc">Haz clic en cualquier imagen para verla en grande. Puedes sustituir estas vistas por tus propias imágenes en la carpeta <code>img/</code>.</p>
+      <p class="section-desc">Haz clic en cualquier imagen para verla en grande. Guarda tus imágenes dentro de <code>img/</code>.</p>
 
       <div class="gallery-grid">
+        <figure class="photo-card" data-title="Lucia y Jason" data-caption="Protagonistas de GTA VI en el estado de Leonida.">
+          <img
+            src="img/500_333.jpg"
+            alt="Lucia y Jason con pañuelos en el rostro bajo un cielo atardecer en Leonida">
+          <figcaption>
+            <strong>Lucia y Jason</strong>
+            <span>Protagonistas de GTA VI en Leonida</span>
+          </figcaption>
+        </figure>
+
         <figure class="photo-card" data-title="Bulevar Neón de Vice City" data-caption="Luces de neón, palmeras y tráfico nocturno en el corazón de la ciudad.">
           <img
             src="https://placehold.co/800x500/1c0f2e/ff2a85?text=VICE+CITY+NEON"
@@ -36,16 +46,6 @@
           <figcaption>
             <strong>Bulevar Neón</strong>
             <span>Vida nocturna y paseos frente al mar</span>
-          </figcaption>
-        </figure>
-
-        <figure class="photo-card" data-title="Lucia y Jason en acción" data-caption="Dúo protagonista recorriendo las carreteras del estado de Leonida.">
-          <img
-            src="https://placehold.co/800x500/241136/00f0ff?text=LUCIA+%26+JASON"
-            alt="Escena de los protagonistas en el estado de Leonida">
-          <figcaption>
-            <strong>Lucia y Jason</strong>
-            <span>Historia y golpes a lo largo de Leonida</span>
           </figcaption>
         </figure>
 
@@ -78,9 +78,9 @@
       <div class="map-layout">
         <figure class="map-frame">
           <img
-            src="https://placehold.co/1000x620/131a2e/00f0ff?text=MAPA+DE+LEONIDA+(pon+aqui+tu+imagen)"
+            src="https://placehold.co/1000x620/131a2e/00f0ff?text=MAPA+DE+LEONIDA+(img/mapa-leonida.jpg)"
             alt="Mapa general del estado de Leonida y Vice City">
-          <figcaption>Vista general del mapa · Haz clic para ampliar</figcaption>
+          <figcaption>Mapa del Estado de Leonida · Haz clic para ampliar</figcaption>
         </figure>
 
         <aside class="map-zones">
@@ -120,4 +120,77 @@
             <td>Vice City, Estado de Leonida</td>
           </tr>
           <tr>
-            <th>Género
+            <th>Género</th>
+            <td>Acción, aventura y mundo abierto</td>
+          </tr>
+          <tr>
+            <th>Motor gráfico</th>
+            <td>RAGE (Rockstar Advanced Game Engine)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar imagen">✕</button>
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-text">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Práctica de Git y GitHub · 1º DAW · Sección 07</p>
+  </footer>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const closeBtn = document.getElementById('lightbox-close');
+
+    document.querySelectorAll('.photo-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        const img = card.querySelector('img');
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxTitle.textContent = card.dataset.title || '';
+        lightboxCaption.textContent = card.dataset.caption || '';
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    document.querySelectorAll('.map-frame').forEach((frame) => {
+      frame.addEventListener('click', () => {
+        const img = frame.querySelector('img');
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxTitle.textContent = 'Mapa del Estado de Leonida';
+        lightboxCaption.textContent = frame.querySelector('figcaption')?.textContent || '';
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function cerrarVisor() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+    }
+
+    closeBtn.addEventListener('click', cerrarVisor);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) cerrarVisor();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') cerrarVisor();
+    });
+  </script>
+
+</body>
+</html>
