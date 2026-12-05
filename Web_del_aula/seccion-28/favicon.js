@@ -5,16 +5,14 @@ const iconos = [
 
 let actual = 0;
 
-function cambiarIcono() {
+const favicon = document.getElementById("favicon");
 
-    actual = (actual + 1) % iconos.length;
+// Mostrar el primer icono
+favicon.href = iconos[0];
 
-    document.getElementById("favicon").href = iconos[actual];
+// Cambiar al segundo después de 1 milisegundo
+setTimeout(() => {
+    actual = 1;
+    favicon.href = iconos[actual];
 
-    // Tiempo aleatorio entre 2 y 7 segundos
-    let tiempo = Math.floor(Math.random() * 5000) + 2000;
-
-    setTimeout(cambiarIcono, tiempo);
-}
-
-cambiarIcono();
+}, 1);
