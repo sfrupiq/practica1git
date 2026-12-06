@@ -1,43 +1,52 @@
-body{
+* {
+    box-sizing: border-box;
+}
+
+body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color:ghostwhite;
+    background-color: ghostwhite;
 }
+
 button {
-    margin: 0px;
+    margin: 0;
     background-color: #c6c6c6;
     color: black;
     padding: 3px 6px;
-    border:black 1px solid;
+    border: 1px solid black;
     border-radius: 2px;
     font-size: 9px;
     font-weight: bold;
     cursor: pointer;
     margin-left: 7px;
 }
+
 button:hover {
     background-color: grey;
 }
-.menu1{
-    background-color:#c6c6c6;
-    padding: 6px;  
+
+.menu1 {
+    background-color: #c6c6c6;
+    padding: 6px;
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    
+    height: 32px;
     z-index: 1000;
 }
-header{
-    background-color:bisque;
+
+header {
+    background-color: bisque;
     padding: 6px;
     position: fixed;
-    top: 40px;
+    top: 32px;
     left: 0;
     width: 100%;
-    height: 80px;
+    height: 92px;
     z-index: 999;
 }
-main{
-    padding-top: 140px;
+
+main {
+    padding-top: 124px;
 }
