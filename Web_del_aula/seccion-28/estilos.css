@@ -1,13 +1,11 @@
 * {
     box-sizing: border-box;
 }
-
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: ghostwhite;
 }
-
 button {
     margin: 0;
     background-color: #c6c6c6;
@@ -20,11 +18,9 @@ button {
     cursor: pointer;
     margin-left: 7px;
 }
-
 button:hover {
     background-color: grey;
 }
-
 .menu1 {
     background-color: #c6c6c6;
     padding: 6px;
@@ -35,10 +31,9 @@ button:hover {
     height: 32px;
     z-index: 1000;
 }
-
 header {
     background-color: bisque;
-    padding: 6px;
+    padding: 10px;
     position: fixed;
     top: 32px;
     left: 0;
@@ -46,7 +41,11 @@ header {
     height: 92px;
     z-index: 999;
 }
-
 main {
     padding-top: 124px;
+}
+section {
+    margin: 20px;
+    background-color: white;
+    padding: 1px 16px;
 }
