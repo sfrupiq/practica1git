@@ -29,6 +29,8 @@ button:hover {
     background-color: #c6c6c6;
     padding: 6px;
     position: fixed;
+    display: flex;
+    align-items: center;
     top: 0;
     left: 0;
     width: 100%;
