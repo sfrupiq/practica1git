@@ -78,7 +78,7 @@ header{
     text-align: justify;
     text-align-last: left;
     hyphens: auto;
-    margin: 1px;
+    margin: 0px;
 }
 
 #pag_inicial h2{
@@ -88,6 +88,9 @@ header{
     margin: 12px 0 0;
 }
 
+#pag_inicial h3{
+    margin: 0px;
+}
 /**#pag_inicial hr{
     margin: 1px;
 }**/
@@ -100,7 +103,7 @@ header{
     flex: 1px;
     flex-shrink: 0;
     background-color: white;
-    padding: 1px 18px;
+    padding: 1px 18px 18px;
     border-radius: 10px;  
     border: 2px solid black;
 }
