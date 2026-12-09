@@ -102,6 +102,7 @@ header{
     background-color: white;
     padding: 1px 18px;
     border-radius: 10px;  
+    border: 2px solid black;
 }
 
 #informacion_serie{
@@ -111,7 +112,7 @@ header{
     background-color: white;
     padding:  8px;
     border-radius: 10px;
-    border: 5px double black;
+    border: 4px double black;
     
     height: 600px;
     overflow-y: auto;
@@ -167,5 +168,17 @@ header{
     margin: 0;
     padding: 0;
     line-height: 1.2;
+}
+
+#pag_inicial .advertencia{
+    background-color: bisque;
+    display: flex;
+    flex-direction: column; /* apila título y texto */
+    justify-content: center;
+    align-items: center;
+    padding: 0px 23px 10px;
+    text-align: justify;
+    margin: 0 15px 10px;
+    border: 3px solid crimson;
 }
 
