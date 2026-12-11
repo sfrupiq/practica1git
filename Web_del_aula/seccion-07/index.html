@@ -1,30 +1,58 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GTA VI · Sección 07</title>
-  <link rel="stylesheet" href="estilos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Theft Auto VI | Bienvenidos a Leonida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <nav>
-    <a href="../index.html">← Volver al índice del aula</a>
-    <span class="badge">SECCIÓN 07 · DAW</span>
-  </nav>
+  <!-- Barra de Navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">GTA <span>VI</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#protagonistas">Protagonistas</a></li>
+          <li><a href="#leonida">Leonida</a></li>
+          <li><a href="#novedades">Novedades</a></li>
+          <li><a href="#lanzamiento" class="btn-nav">Info & Plataformas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-  <main class="contenedor">
-    <h1>Grand Theft Auto VI</h1>
-    <p class="subtitulo">Lucia y Jason en el estado de Leonida.</p>
+  <!-- Sección Hero -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">ROCKSTAR GAMES PRESENTA</span>
+        <h1>GRAND THEFT AUTO <span class="vi-accent">VI</span></h1>
+        <p class="subtitle">
+          Viaja al estado de Leonida, hogar de las calles empapadas de neón de Vice City y mucho más allá, en la evolución más grande e inmersiva de la saga Grand Theft Auto hasta la fecha.
+        </p>
+        <div class="hero-buttons">
+          <a href="#historia" class="btn btn-primary">Explorar la Historia</a>
+          <a href="#leonida" class="btn btn-secondary">Descubrir el Mapa</a>
+        </div>
+      </div>
 
-    <figure class="marco-imagen">
-      <img src="500_333.jpeg" alt="Lucia y Jason, protagonistas de GTA VI">
-    </figure>
-  </main>
+      <div class="hero-media">
+        <div class="image-frame">
+          <img src="500_333.jpeg" alt="Lucia y Jason en Grand Theft Auto VI" class="hero-img">
+          <div class="image-caption">
+            <span>LUCIA & JASON</span> • VICE CITY, LEONIDA
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <footer>
-    <p>Práctica de Git y GitHub · 1º DAW · Sección 07</p>
-  </footer>
-
-</body>
-</html>
+  <!-- Sección Historia -->
+  <section id="historia
