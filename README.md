@@ -2,6 +2,9 @@
 
 Este repositorio reúne las webs del grupo en una sola portada. Cada alumno elige el tema y el diseño de su web y la desarrolla en la sección que le asigne el profesor. Usaremos Git para guardar avances y GitHub para revisar el trabajo antes de incorporarlo a `main`.
 
+## URL de la web
+https://sally-languages-land-presenting.trycloudflare.com/
+
 ## Ver la web
 
 Después de clonar el repositorio, abre el `index.html` de la raíz en tu navegador y elige una de las 30 secciones del menú. También puedes consultar el código de cada sección desde este índice.
