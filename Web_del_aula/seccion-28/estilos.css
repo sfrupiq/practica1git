@@ -208,3 +208,57 @@ header{
 
 /**hacer que la columna2 cuando la ventana se achique se ponga de la 
 sección pag_inicial**/
+
+.barra_superior{
+    display: flex;
+    flex-direction: column;
+}
+
+.nav2 {
+    background-color: #c6c6c6;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 1px;
+    gap: 10px;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: black;
+}
+
+/* Lista desplegable */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 1px;
+    margin: 0;
+    list-style: none;
+    min-width: 180px;
+    background-color:#c6c6c6;
+    z-index: 10;
+}
+
+/* Mostrar lista */
+.desplegable:hover .submenu {
+    display: block;
+}
+
+/* Efectos */
+
+ #delta:hover{
+    background-color: black;
+    color: white;
+}
