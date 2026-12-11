@@ -1,0 +1,144 @@
+Estructura
+<!DOCTYPE html>   → Documento HTML
+<html>            → Inicio del documento
+<head>            → Información de la página
+<title>           → Título de la pestaña
+<body>            → Contenido visible
+
+<meta charset="UTF-8">  → Metadatos para interpretar caracteres UTF-8 (la mayoría de caracteres)
+---------------------------------------------
+Encabezados
+<h1>              → Título principal
+<h2>              → Subtítulo
+<h3> ... <h6>     → Niveles inferiores
+
+---------------------------------------------
+Texto
+<p>               → Párrafo
+<strong>          → Texto importante
+<em>              → Texto enfatizado
+<mark>            → Texto resaltado
+<small>           → Texto secundario
+
+---------------------------------------------
+Saltos
+<br>              → Salto de línea
+<hr>              → Separador
+
+---------------------------------------------
+Enlaces
+<a>               → Enlace
+href=""           → Dirección del enlace
+target="_blank"   → Abrir en otra pestaña
+---------------------------------------------
+
+Imágenes
+<img>             → Imagen
+src=""            → Ruta de la imagen
+alt=""            → Descripción
+width=""          → Ancho
+height=""         → Alto
+
+---------------------------------------------
+Listas
+<ul>              → Lista sin orden
+<ol>              → Lista ordenada
+<li>              → Elemento de una lista
+
+----------------------------------------------
+Otros
+<!-- -->          → Comentario
+
+Tablas
+<table border="1">
+
+    <tr>
+        <th>Asignatura</th>
+        <th>Horas</th>
+    </tr>
+
+    <tr>
+        <td>Lenguajes de Marcas</td>
+        <td>3</td>
+    </tr>
+
+    <tr>
+        <td>Programación</td>
+        <td>8</td>
+    </tr>
+
+</table>
+
+
+<a href="otro-documento.html">
+    Ver documentación relacionada
+</a>
+
+
+--------------------
+
+
+<form>  
+
+<label for="texto">Texto:</label>
+<input type="text" id="texto" name="texto">
+<br><br>
+
+<label for="password">Contraseña:</label>
+<input type="password" id="password" name="password">
+<br><br>
+
+<label for="correo">Correo electrónico:</label>
+<input type="email" id="correo" name="correo">
+<br><br>
+
+<label for="numero">Número:</label>
+<input type="number" id="numero" name="numero">
+<br><br>
+
+<label for="fecha">Fecha:</label>
+<input type="date" id="fecha" name="fecha">
+<br><br>
+
+<label for="hora">Hora:</label>
+<input type="time" id="hora" name="hora">
+<br><br>
+
+<input type="radio" id="manana" name="turno" value="manana">
+<label for="manana">Mañana</label>
+<br><br>
+
+<input type="checkbox" id="acepto" name="acepto">
+<label for="acepto">Acepto las condiciones</label>
+<br><br>
+
+<label for="archivo">Archivo:</label>
+<input type="file" id="archivo" name="archivo">
+<br><br>
+
+<label for="color">Color:</label>
+<input type="color" id="color" name="color">
+<br><br>
+
+<label for="rango">Rango:</label>
+<input type="range" id="rango" name="rango">
+<br><br>
+
+<input type="submit" value="Enviar">
+<br><br>
+
+<input type="reset" value="Reiniciar">
+<br><br>
+
+<input type="button" value="Pulsar">
+
+</form>
+
+#######
+
+<h2>Ejemplo de iframe</h2> 
+
+<iframe src="https://www.example.com" width="600" height="400"> </iframe>
+
+<iframe src="*url*" title="*description*"></iframe>
+

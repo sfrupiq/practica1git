@@ -1,0 +1,210 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: ghostwhite;
+}
+
+.barra_superior {
+    display: block; /**Antes era flex**/
+    width: 100%; /**Está linea no estaba antes**/
+}
+
+.menu1 {
+    background-color: rgb(114, 114, 114);
+    padding: 6px;
+    flex-direction: column;
+}
+
+button {
+    margin: 1px;
+    background-color: #c6c6c6;
+    color: black;
+    padding: 3px 6px;
+    border: 1px solid black;
+    border-radius: 2px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 11px;
+}
+
+button:hover {
+    background-color: grey;
+}
+
+.cabecera{
+    background-color: wheat;
+    padding: 6px 20px;
+    
+}
+
+.logo{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+main{
+    margin: 21px 29px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    /**margin: 0;**/
+    font-family: Bebas Neue, sans-serif;
+    font-size: 35px;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pie{
+    background-color:gainsboro;
+    padding: 20px;
+}
+
+#pag_inicial p{
+    font-family: Tahoma, sans-serif;
+    font-size: 16px;
+    text-align: justify;
+    text-align-last: left;
+    hyphens: auto;
+    margin: 1px;
+}
+
+#pag_inicial h2{
+    font-family:Imact, sans-serif;
+    font-size: 25px;
+    text-align: left;
+    margin: 12px 0 0;
+}
+
+#pag_inicial h3, br{
+    margin: 3px;
+}
+/**#pag_inicial hr{
+    margin: 1px;
+}**/
+
+#pag_inicial{
+    /**flex puede ajustar el tamaño de los elementos hijos 
+    en un contenedor flexible si solo le pones una cifra
+    ejem: flex: 1;
+    Pero para mantener un tamaño fijo: flex: 0 0 [tamaño];**/
+    flex: 1;
+    flex-shrink: 0;
+    background-color: white;
+    padding: 1px 18px 18px;
+    border-radius: 10px;  
+    border: 2px solid black;
+    min-width: 400px;
+}
+
+#informacion_serie{
+    flex: 0 0 295px;
+    width: 295px;
+    box-sizing: border-box;
+    background-color: white;
+    padding:  8px;
+    border-radius: 10px;
+    border: 4px double black;
+    
+    height: 400px; /**Originalmente era 600px**/
+    overflow-y: auto;
+}
+
+#informacion_serie table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#informacion_serie img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+#informacion_serie th, #informacion_serie td {
+    border: 2px solid black;
+    padding: 2px;
+    font-size: 14px;
+}
+
+.imagentitulo{
+    padding: 0;
+}
+
+#informacion_serie .imagentitulo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+}
+
+#informacion_serie .posterserie img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+}
+
+.carmesicasilla{
+    background-color: crimson;
+    color: white;
+}
+
+.tabla_serie ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.tabla_serie li {
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+#pag_inicial .advertencia{
+    background-color: bisque;
+    display: flex;
+    flex-direction: column; /* apila título y texto */
+    justify-content: center;
+    align-items: center;
+    padding: 0px 23px 10px;
+    text-align: justify;
+    margin: 0 15px 10px;
+    border: 3px solid crimson;
+}
+
+#nombreArmaduras{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 2px;
+    
+}
+
+.columna2{
+    display: column;
+    flex-direction: column;
+    gap: 7px;
+    background-color: rgb(114, 114, 114);
+    padding: 16px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+/**hacer que la columna2 cuando la ventana se achique se ponga de la 
+sección pag_inicial**/
