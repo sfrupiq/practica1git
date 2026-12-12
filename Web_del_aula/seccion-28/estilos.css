@@ -49,6 +49,7 @@ main{
     display: flex;
     gap: 15px;
     flex-wrap: wrap;
+    align-items: flex-start;
 }
 
 header h1 {
@@ -81,14 +82,20 @@ header{
     text-align: justify;
     text-align-last: left;
     hyphens: auto;
-    margin: 1px;
+    margin: 3px;
 }
 
-#pag_inicial h2{
+#pag_inicial .h2{
     font-family:Imact, sans-serif;
     font-size: 25px;
-    text-align: left;
-    margin: 12px 0 0;
+}
+
+#pag_inicial .home{
+    margin: 7px;
+    background-color: #999;
+    padding: 3px;
+    border-radius: 5px;
+    border: 6px double black;
 }
 
 #pag_inicial h3, br{
@@ -106,7 +113,7 @@ header{
     flex: 1;
     flex-shrink: 0;
     background-color: white;
-    padding: 1px 18px 18px;
+    padding: 1px 20px 20px;
     border-radius: 10px;  
     border: 2px solid black;
     min-width: 400px;
@@ -190,10 +197,14 @@ header{
 }
 
 #nombreArmaduras{
-    background-color: white;
+    background-color: rgb(221, 220, 220);
     border: 1px solid black;
     border-radius: 2px;
-    
+    padding: 4px;
+}
+
+#nombreArmaduras h3{
+    margin: 0 0 1px;
 }
 
 .columna2{
@@ -206,59 +217,56 @@ header{
     border: 2px solid black;
 }
 
-/**hacer que la columna2 cuando la ventana se achique se ponga de la 
-sección pag_inicial**/
+.boton {
+    padding: 6px;
+    background-color: #c6c6c6;
+    color: black;
+    text-decoration: none;
+    border-radius: 2px;
+    border: 1px solid #999;
+    font-size: 10px;
+}
 
-.barra_superior{
+.delta{
+    background-color: black;
+    color: orange;
+    border: 4px double whitesmoke;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.delta:hover {
+    font-size: 15px;
+}
+
+.faiz{
+    background-color: black;
+    color: rgb(255, 247, 0);
+    border: 4px double crimson;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.faiz:hover {
+    font-size: 15px;
+}
+
+.kaixa{
+     background-color: black;
+    color: purple;
+    border: 4px double gold;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.kaixa:hover {
+   font-size: 15px;
+}
+
+.principales{
+    margin: 2px;
+    background-color:dimgray;
+    border-radius: 3px;
+    padding: 3px;
     display: flex;
     flex-direction: column;
-}
-
-.nav2 {
-    background-color: #c6c6c6;
-}
-
-.menu {
-    display: flex;
-    list-style: none;
-    padding: 0;
-    margin: 1px;
     gap: 10px;
 }
 
-.menu li {
-    position: relative;
-}
-
-.menu a {
-    display: block;
-    padding: 12px 20px;
-    text-decoration: none;
-    color: black;
-}
-
-/* Lista desplegable */
-.submenu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    padding: 1px;
-    margin: 0;
-    list-style: none;
-    min-width: 180px;
-    background-color:#c6c6c6;
-    z-index: 10;
-}
-
-/* Mostrar lista */
-.desplegable:hover .submenu {
-    display: block;
-}
-
-/* Efectos */
-
- #delta:hover{
-    background-color: black;
-    color: white;
-}
