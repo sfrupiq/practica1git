@@ -11,15 +11,15 @@ Después de clonar el repositorio, abre el `index.html` de la raíz en tu navega
 
 | 01–10 | 11–20 | 21–30 |
 | --- | --- | --- |
-| [Sección 01](Web_del_aula/seccion-01/) | [Sección 11](Web_del_aula/seccion-11/) | [Sección 21](seccion-21/) |
+| [Sección 01](Web_del_aula/seccion-01/) | [Sección 11](Web_del_aula/seccion-11/) | [Sección 21](Web_del_aula/seccion-21/) |
 | [Sección 02](Web_del_aula/seccion-02/) | [Sección 12](Web_del_aula/seccion-12/) | [Sección 22](Web_del_aula/seccion-22/) |
 | [Sección 03](Web_del_aula/seccion-03/) | [Sección 13](Web_del_aula/seccion-13/) | [Sección 23](Web_del_aula/seccion-23/) |
 | [Sección 04](Web_del_aula/seccion-04/) | [Sección 14](Web_del_aula/seccion-14/) | [Sección 24](Web_del_aula/seccion-24/) |
 | [Sección 05](Web_del_aula/seccion-05/) | [Sección 15](Web_del_aula/seccion-15/) | [Sección 25](Web_del_aula/seccion-25/) |
 | [Sección 06](Web_del_aula/seccion-06/) | [Sección 16](Web_del_aula/seccion-16/) | [Sección 26](Web_del_aula/seccion-26/) |
 | [Sección 07](Web_del_aula/seccion-07/) | [Sección 17](Web_del_aula/seccion-17/) | [Sección 27](Web_del_aula/seccion-27/) |
-| [Sección 08](Web_del_aula/seccion-08/) | [Sección 18](Web_del_aula/seccion-18/) | [Sección 28](seccion-28/) |
-| [Sección 09](Web_del_aula/seccion-09/) | [Sección 19](Web_del_aula/seccion-19/) | [Sección 29](seccion-29/) |
+| [Sección 08](Web_del_aula/seccion-08/) | [Sección 18](Web_del_aula/seccion-18/) | [Sección 28](Web_del_aula/seccion-28/) |
+| [Sección 09](Web_del_aula/seccion-09/) | [Sección 19](Web_del_aula/seccion-19/) | [Sección 29](Web_del_aula/seccion-29/) |
 | [Sección 10](Web_del_aula/seccion-10/) | [Sección 20](Web_del_aula/seccion-20/) | [Sección 30](Web_del_aula/seccion-30/) |
 
 ## Trabajar en tu sección
