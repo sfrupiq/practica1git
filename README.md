@@ -66,3 +66,13 @@ Cuando lo indique el profesor, abre una **pull request** en GitHub. Selecciona `
 
 Al fusionar la pull request, el enlace que ya existe en la portada de `main` abrirá tu web actualizada.
 
+
+6. **Validadores** 
+
+https://validator.w3.org/nu/
+
+https://jigsaw.w3.org/css-validator/?lang=es
+
+https://validator.w3.org/feed/
+
+
