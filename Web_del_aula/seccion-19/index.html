@@ -1,16 +1,122 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sección 19</title>
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felices Fiestas - IES Domingo Pérez Minik</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #143620, #2d5a27);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow: hidden; /* Evita barras de desplazamiento por la nieve */
+            position: relative;
+        }
+
+        .tarjeta {
+            background-color: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(5px);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            max-width: 600px;
+            width: 90%;
+            border: 2px solid #d4af37;
+            z-index: 10; /* Mantiene la tarjeta por encima de la nieve */
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #ffd700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.7), 2px 2px 5px rgba(0, 0, 0, 0.6);
+            animation: brillo 2s infinite alternate;
+        }
+
+        @keyframes brillo {
+            from { text-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 2px 2px 5px rgba(0, 0, 0, 0.6); }
+            to { text-shadow: 0 0 20px rgba(255, 215, 0, 1), 2px 2px 8px rgba(0, 0, 0, 0.8); }
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 3px solid #ffffff;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .firma {
+            font-size: 1.2rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #f8f9fa;
+            margin: 0;
+        }
+
+        /* Estilos de los copos de nieve */
+        .copo {
+            position: fixed;
+            top: -10%;
+            color: #ffffff;
+            user-select: none;
+            pointer-events: none;
+            z-index: 1;
+            animation: caer linear infinite;
+        }
+
+        @keyframes caer {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+            100% {
+                transform: translateY(115vh) rotate(360deg);
+            }
+        }
+    </style>
 </head>
 <body>
-  <nav><a href="../index.html">Volver al índice</a></nav>
-  <main>
-    <h1>Sección 19</h1>
-    <!-- Desarrolla aquí tu web. -->
-  </main>
+
+    <div class="tarjeta">
+        <h1>🎄 ¡Felices Fiestas! 🎄</h1>
+        
+        <!-- Asegúrate de dejar aquí el nombre y extensión que te funcionó -->
+        <img src="navidad.jpg" alt="Imagen de Felices Fiestas">
+        
+        <p class="firma">By Aarón - IES Domingo Pérez Minik</p>
+    </div>
+
+    <!-- Script que genera los copos de nieve automáticamente -->
+    <script>
+        const cantidadCopos = 50;
+        const simbolos = ['❄', '❅', '❆', '•'];
+
+        for (let i = 0; i < cantidadCopos; i++) {
+            const copo = document.createElement('div');
+            copo.classList.add('copo');
+            copo.innerText = simbolos[Math.floor(Math.random() * simbolos.length)];
+            
+            // Posición, tamaño, opacidad y velocidad aleatorias
+            copo.style.left = Math.random() * 100 + 'vw';
+            copo.style.fontSize = (Math.random() * 18 + 10) + 'px';
+            copo.style.opacity = Math.random() * 0.7 + 0.3;
+            copo.style.animationDuration = (Math.random() * 5 + 4) + 's';
+            copo.style.animationDelay = (Math.random() * 5) + 's';
+            
+            document.body.appendChild(copo);
+        }
+    </script>
+
 </body>
 </html>
+
