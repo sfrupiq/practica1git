@@ -1,16 +1,114 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sección 26</title>
-  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos de Computación</title>
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <nav><a href="../index.html">Volver al índice</a></nav>
+
+  <header class="cabecera">
+    <h1>TecnoPunto</h1>
+    <nav>
+      <ul>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#especificaciones">Especificaciones</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-    <h1>Sección 26</h1>
-    <!-- Desarrolla aquí tu web. -->
+    <section class="presentacion">
+      <h2>Todo para tu computadora</h2>
+      <p>Portátiles, periféricos y componentes con garantía oficial.</p>
+    </section>
+
+    <section id="productos">
+      <h2>Productos destacados</h2>
+      <div class="cuadricula">
+
+        <article class="producto">
+          <img src="img/omen-16.png" alt="Portátil HP OMEN 16">
+          <h3>Portátil HP OMEN 16</h3>
+          <p class="descripcion">Portátil gaming de 16", ideal para juegos y trabajo exigente.</p>
+          <p class="precio">699 €</p>
+          <button type="button">Añadir al carrito</button>
+        </article>
+
+        <article class="producto">
+          <img src="img/hyperx-alloy.avif" alt="Teclado mecánico HyperX Alloy Origins">
+          <h3>Teclado HyperX Alloy Origins</h3>
+          <p class="descripcion">Teclado mecánico para gaming con conexión por cable.</p>
+          <p class="precio">89 €</p>
+          <button type="button">Añadir al carrito</button>
+        </article>
+
+        <article class="producto">
+          <img src="img/asus-27.webp" alt="Monitor ASUS ROG de 27 pulgadas">
+          <h3>Monitor ASUS 27"</h3>
+          <p class="descripcion">Monitor de 27" para juegos con alta frecuencia de actualización.</p>
+          <p class="precio">249 €</p>
+          <button type="button">Añadir al carrito</button>
+        </article>
+
+        <article class="producto">
+          <img src="img/corsair-ironclaw.webp" alt="Ratón inalámbrico Corsair Ironclaw RGB">
+          <h3>Ratón Corsair Ironclaw RGB</h3>
+          <p class="descripcion">Ratón inalámbrico para gaming con iluminación RGB.</p>
+          <p class="precio">35 €</p>
+          <button type="button">Añadir al carrito</button>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="especificaciones">
+      <h2>Comparativa rápida</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Conexión</th>
+            <th>Garantía</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Portátil HP OMEN 16</td>
+            <td>Wi-Fi, Bluetooth</td>
+            <td>2 años</td>
+            <td>699 €</td>
+          </tr>
+          <tr>
+            <td>Teclado HyperX Alloy Origins</td>
+            <td>USB</td>
+            <td>2 años</td>
+            <td>89 €</td>
+          </tr>
+          <tr>
+            <td>Monitor ASUS 27"</td>
+            <td>HDMI, DisplayPort</td>
+            <td>3 años</td>
+            <td>249 €</td>
+          </tr>
+          <tr>
+            <td>Ratón Corsair Ironclaw RGB</td>
+            <td>Inalámbrico</td>
+            <td>2 años</td>
+            <td>35 €</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
   </main>
+
+  <footer id="contacto">
+    <p>Contacto: info@tecnopunto.example · Tel. 900 000 000</p>
+    <p>&copy; 2026 TecnoPunto. Todos los derechos reservados.</p>
+  </footer>
+
 </body>
 </html>
