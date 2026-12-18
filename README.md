@@ -3,7 +3,10 @@
 Este repositorio reúne las webs del grupo en una sola portada. Cada alumno elige el tema y el diseño de su web y la desarrolla en la sección que le asigne el profesor. Usaremos Git para guardar avances y GitHub para revisar el trabajo antes de incorporarlo a `main`.
 
 ## URL de la web
-https://finances-red-cos-strategy.trycloudflare.com/ 
+https://contrary-morris-medicare-probe.trycloudflare.com
+
+https://contrary-morris-medicare-probe.trycloudflare.com/Ejemplo_RSS/
+
 
 ## Ver la web
 
