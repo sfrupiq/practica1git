@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Rutas de Gran Canaria</title>
+        <link>https://aula.example.org/lucia/index.html</link>
+        <description>Paseos y rutas por la isla.</description>
+
+        <!-- Copia este bloque item para añadir otra noticia. -->
+        <item>
+            <title>Un paseo por El Confital</title>
+            <link>https://aula.example.org/lucia/index.html#confital</link>
+            <description>He añadido un mapa del paseo y dos fotos de la costa.</description>
+        </item>
+    </channel>
+</rss>

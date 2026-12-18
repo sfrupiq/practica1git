@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Nombre de mi web</title>
+        <link>https://aula.example.org/mi-carpeta/index.html</link>
+        <description>Breve descripción de mi web.</description>
+
+        <!-- Copia este bloque item para añadir otra noticia. -->
+        <item>
+            <title>Título de la noticia</title>
+            <link>https://aula.example.org/mi-carpeta/index.html#mi-noticia</link>
+            <description>Breve resumen de la noticia.</description>
+        </item>
+    </channel>
+</rss>
