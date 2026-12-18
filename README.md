@@ -76,5 +76,25 @@ https://jigsaw.w3.org/css-validator/?lang=es
 https://validator.w3.org/feed/
 
 
+## Actualizar tu rama con los cambios de main
+
+Si tu rama se ha quedado desactualizada, guarda primero tus cambios con un commit y ejecuta los siguientes comandos:
+
+```bash
+git switch main
+git pull origin main
+git switch seccion-07
+git merge main
+git push
+```
+
+- `git switch main`: cambia a la rama principal.
+- `git pull origin main`: descarga los últimos cambios de `main`.
+- `git switch seccion-07`: vuelve a tu rama.
+- `git merge main`: incorpora los cambios de `main` a tu rama.
+- `git push`: sube tu rama actualizada a GitHub.
+
+Recuerda sustituir `seccion-07` por el nombre de tu rama.
+
 
 
